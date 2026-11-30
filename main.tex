@@ -3,8 +3,9 @@
 \usepackage{multirow,enumerate}
 \usepackage{floatflt,enumerate}
 \usepackage[dvips]{graphicx}
-\usepackage[usenames,dvipsnames]{color}
+\usepackage[dvipsnames]{xcolor} % xcolor (superset of color) needed by orcidlink
 \usepackage[bookmarks=true,citecolor=Brown,urlcolor=Blue,bookmarksopen=true,bookmarksnumbered=true,bookmarkstype=toc,colorlinks=true]{hyperref}
+\usepackage{orcidlink} % ORCID icon (TikZ; any engine)
 \usepackage{multicol,fancyhdr}
 \usepackage{times}
 %\usepackage[T1]{fontenc} % Needed for Type1 Concrete
@@ -98,7 +99,7 @@
 
 \begin{tabbing}
 \noindent \=\emph{Personal website}:\hspace{10ex}\=\href{http://www.david-bieri.com/}{\texttt{david-bieri.com}}\\[3pt]
-\>\emph{ORCID}:\>\href{https://orcid.org/0000-0002-4322-5950}{\texttt{0000-0002-4322-5950}}\\[3pt]
+\>\emph{ORCID}:\>\orcidlink{0000-0002-4322-5950}\,\href{https://orcid.org/0000-0002-4322-5950}{\texttt{0000-0002-4322-5950}}\\[3pt]
 \>\emph{August L\"{o}sch archive}:\>\href{https://www.august-loesch.org/}{\texttt{august-loesch.org}}\\
 %\noindent \=\emph{Website}:\hspace{6ex}\=\href{http://www-personal.umich.edu/\~bieri}{\texttt{http://www-personal.umich.edu/ bieri}}\\
 %\noindent\>\emph{SSRN}:\> \href{http://ssrn.com/author=96491}{\texttt{http://ssrn.com/author=96491}}\\
